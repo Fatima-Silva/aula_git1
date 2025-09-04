@@ -1,1 +1,2 @@
 Versão 1: Este é o conteudo inicial do arquivo. 
+Versão 2: Adciona uma segunda linha com informações atualizadas.
